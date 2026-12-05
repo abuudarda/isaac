@@ -1,0 +1,6 @@
+{
+  "name": "Innovation Builder Construction",
+  "description": "Reliable roofing and siding services in Metro Detroit — complete roof replacements, new shingles, and siding backed by a 5-year workmanship warranty and free inspections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* Subtle GPU-accelerated scroll-reveal entrance (transform + opacity only) */
+.scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition-property: opacity, transform;
+  transition-duration: 550ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal[data-revealed='true'] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+.scroll-reveal[data-delay='0'] {
+  transition-delay: 0ms;
+}
+
+.scroll-reveal[data-delay='60'] {
+  transition-delay: 60ms;
+}
+
+.scroll-reveal[data-delay='120'] {
+  transition-delay: 120ms;
+}
+
+.scroll-reveal[data-delay='180'] {
+  transition-delay: 180ms;
+}
+
+.scroll-reveal[data-delay='240'] {
+  transition-delay: 240ms;
+}
+
+.scroll-reveal[data-delay='300'] {
+  transition-delay: 300ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .scroll-reveal,
+  .scroll-reveal[data-revealed='true'] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+}
